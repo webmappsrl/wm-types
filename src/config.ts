@@ -71,6 +71,15 @@ export interface OPTIONS {
   poiMinRadius: number;
   poiMinZoom: number;
   poiSelectedRadius: number;
+  /**
+   * Stampa PDF delle schede attiva per l'App (wm-package, oc:8982). Il nome è quello che il backend
+   * emette, in snake_case come `print_track_enable`.
+   */
+  ec_pdf_enabled?: boolean;
+  /**
+   * @deprecated Usare `ec_pdf_enabled`: wm-package emette lo stesso valore per compatibilità. Sui
+   * config di Geohub è l'unico flag della stampa.
+   */
   print_track_enable?: boolean;
   privacyUrl: string;
   resetFiltersAtStartup: boolean;
