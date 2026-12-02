@@ -13,9 +13,10 @@ Il perché delle singole scelte sta nelle pagine di [docs/knowledge/](../../docs
   `webmapp-app`. La guardia è un `grep -rn "<NomeTipo>"` sull'intero albero sorgente **prima** di
   togliere la riga, non dopo.
 
-- **Le chiavi di `OPTIONS` sono camelCase, non snake_case.** Si chiama `showFavorites`, non
-  `show_favorites`: qui il nome non segue la convenzione del backend, e sbagliarlo produce un flag
-  che nessun `config.json` valorizzerà mai — senza errori, solo una feature che non si accende.
+- **Il nome di una chiave di `OPTIONS` è quello che il backend emette, non una convenzione.** I
+  flag recenti sono camelCase (`showFavorites`), ma `download_track_enable`, `print_track_enable`
+  ed `ec_pdf_enabled` sono snake_case: un nome che non combacia produce un flag che nessun
+  `config.json` valorizzerà mai — senza errori, solo una feature che non si accende (oc:9094).
 
 - **Il matching dei redirect è per sottostringa**: `hostname.includes(key)`. Quindi
   `www.maps.esempio.it` matcha la entry `maps.esempio.it` da solo, e una chiave corta matcha più

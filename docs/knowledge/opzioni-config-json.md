@@ -9,6 +9,7 @@
 | `showTrackRemainingDistance?: boolean` | oc:8177 | la card della distanza rimanente | `wm-core/docs/knowledge/profilo-altimetrico-e-distanza.md` |
 | `ugcTrackShareEnabled?: boolean` | oc:8183 | il pulsante «Condividi» in `ugc-track-properties` | `wm-core/docs/knowledge/ugc.md` |
 | `showFavorites?: boolean` | oc:8176 | il cuoricino preferiti sui layer | `wm-core/docs/knowledge/layer-box-e-home-layer.md` |
+| `ec_pdf_enabled?: boolean` | oc:9094 | il link «Apri PDF» nei link utili di una traccia EC; se manca vale `print_track_enable`, ora `@deprecated` | `wm-core/docs/features/9094-link-apri-pdf-della-traccia-api-dello-shard-e-colore-primary/` |
 
 ## Perché così
 
@@ -18,4 +19,4 @@
 
 ## La trappola del nome
 
-La chiave è `showFavorites`, **camelCase**, non `show_favorites`: in `OPTIONS` il nome non segue lo snake_case del backend. Sta in [.claude/rules/tipi-condivisi.md](../../.claude/rules/tipi-condivisi.md).
+Il nome di una chiave è quello che il backend scrive nel `config.json`: camelCase per i flag recenti (`showFavorites`), snake_case per `download_track_enable`, `print_track_enable` ed `ec_pdf_enabled`. Sta in [.claude/rules/tipi-condivisi.md](../../.claude/rules/tipi-condivisi.md).
