@@ -208,4 +208,12 @@ export const redirects: Redirects = {
     shardName: 'geohub',
     appId: 64,
   },
+  'map.sardegnasentieri.it': {
+    shardName: 'forestas',
+    appId: 1,
+  },
+  'map.forestas.maphub.it': {
+    shardName: 'forestas',
+    appId: 1,
+  },
 };
