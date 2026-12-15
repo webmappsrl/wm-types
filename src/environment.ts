@@ -134,7 +134,7 @@ export const shards: Shards = {
     origin: 'https://forestas.maphub.it',
     elasticApi: 'https://forestas.maphub.it/api/v2/elasticsearch',
     graphhopperHost: 'https://graphhopper.webmapp.it/',
-    awsApi: 'https://forestas.maphub.it/wmfe/forestas',
+    awsApi: 'https://wmfe.s3.eu-central-1.amazonaws.com/forestas',
   },
   forestasdev: {
     origin: 'https://forestas.dev.maphub.it',
