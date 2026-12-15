@@ -131,8 +131,8 @@ export const shards: Shards = {
     awsApi: 'https://ersaf.dev.maphub.it/wmfe/ersafdev',
   },
   forestas: {
-    origin: 'https://forestas.maphub.it',
-    elasticApi: 'https://forestas.maphub.it/api/v2/elasticsearch',
+    origin: 'https://catasto.forestas.maphub.it',
+    elasticApi: 'https://catasto.forestas.maphub.it/api/v2/elasticsearch',
     graphhopperHost: 'https://graphhopper.webmapp.it/',
     awsApi: 'https://wmfe.s3.eu-central-1.amazonaws.com/forestas',
   },
